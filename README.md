@@ -7,7 +7,7 @@ Desktop app that **watches YouTube channels** and **records livestreams** automa
 
 <!-- Public / end-user doc. Maintainer notes: docs/DEV.md (Forgejo). Version is also in package.json. -->
 
-**Current version: 1.3.8**
+**Current version: 1.3.9**
 
 **Privacy:** [Privacy Policy](https://github.com/liquidcryptid/yt-live-recorder/blob/main/docs/PRIVACY.md) · Support: liquidcryptid@gmail.com
 
@@ -77,6 +77,11 @@ AppImage supports **in-app updates**: a green **Update x.y.z** badge may appear 
 ## Patch notes
 
 Full history: [`CHANGELOG.md`](CHANGELOG.md).
+
+### 1.3.9
+
+- Members-only and age-restricted streams can record again with **Use cookies from Firefox**. The app ships its own Node.js program for YouTube’s check. You do not install Node yourself.
+- Downloader updated (yt-dlp 2026.12.13).
 
 ### 1.3.8
 
