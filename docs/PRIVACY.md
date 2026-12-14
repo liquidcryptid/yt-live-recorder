@@ -22,7 +22,7 @@ Support and privacy questions: **liquidcryptid@gmail.com**.
 
 ## What the app does
 
-YTLiveRecorder monitors YouTube channel pages or streams that **you** configure and can record livestreams to folders **you** choose, using bundled open-source tools (including yt-dlp and FFmpeg).
+YTLiveRecorder monitors YouTube channel pages or streams that **you** configure and can record livestreams to folders **you** choose, using bundled open-source tools (including yt-dlp, FFmpeg, and Node.js). Node.js runs only on your computer so yt-dlp can solve YouTube’s page check. It is not a separate app, and it does not upload recordings.
 
 ## Information stored on your device
 
@@ -32,7 +32,7 @@ The app may create or use local files such as:
 |------|----------------------------|---------|
 | Settings (folder path, channel list, cookie browser preference) | `%APPDATA%\yt-live-recorder\settings.json` | Remember your preferences |
 | Application logs | `%APPDATA%\yt-live-recorder\logs\` | Diagnose problems |
-| Staged tools (yt-dlp, ffmpeg copies) | `%APPDATA%\yt-live-recorder\bin\` | Run recordings reliably |
+| Staged tools (yt-dlp, Node.js, ffmpeg, ffprobe copies) | `%APPDATA%\yt-live-recorder\bin\` | Run recordings on this PC. Node.js is the local JavaScript solver |
 | Temporary recording segments | `%LOCALAPPDATA%\yt-live-recorder\YTLiveRecorderTemp\` (Linux: `~/.cache/yt-live-recorder/YTLiveRecorderTemp`) | In-progress downloads before finalize |
 | Finished recordings | The folder **you** select | Your media files |
 | Optional cookies export | Under app data (if you enable browser cookies) | Access membership/age-restricted streams **you** are allowed to view |
