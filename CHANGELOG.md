@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.3.9 — 2026-12-13
+
+### Bug fixes
+- **Members-only / age-restricted cookies can solve YouTube’s JS challenge** — Store 1.3.8 pointed yt-dlp at the WindowsApps executable as Node. yt-dlp rejected that file, so cookie clients got no formats. The app now ships the official Node.js 24.24.0 binary next to yt-dlp and passes `--no-js-runtimes` before `--js-runtimes node:<path>` so a Deno on PATH cannot take priority. Electron-as-Node remains only when that binary is missing (`npm start` before `download-deps`).
+- **Cookie jobs no longer force an old player-client list** — yt-dlp 2026.12 picks logged-in clients (`tv_downgraded` and web / web_creator) when a cookies file is present. The app still passes `formats=missing_pot`. Public from-start jobs still pass no extractor args.
+
+### Changes
+- **yt-dlp nightly 2026.12.13.232732** (was 2026.08.20.234504).
+
 ## 1.3.8 — 2026-09-11
 
 ### Changes
